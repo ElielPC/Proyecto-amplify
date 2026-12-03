@@ -10,7 +10,7 @@ const schema = a.schema({
   Todo: a
     .model({
       name: a.string(),
-      amoubt: a.float(),
+      amount: a.float(),
 
     })
     .authorization((allow) => [allow.owner()]),
